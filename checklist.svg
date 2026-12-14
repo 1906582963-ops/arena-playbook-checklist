@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<rect width="1080" height="1350" fill="#101218"/>
+<rect width="14" height="1350" fill="#ffb400"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="64" y="100" font-size="36" font-weight="bold" fill="#ffb400">用 AI 打赏金赛前</text>
+<text x="64" y="180" font-size="58" font-weight="bold" fill="#f0f2f5">先查这 6 件事</text>
+<text x="64" y="330" font-size="40" fill="#dce0e8">1 允不允许 AI 参赛？要交日志吗？</text>
+<text x="64" y="440" font-size="40" fill="#dce0e8">2 你的 agent 在官方名单里吗？</text>
+<text x="64" y="550" font-size="40" fill="#dce0e8">3 日志能公开吗？有私密内容吗？</text>
+<text x="64" y="660" font-size="40" fill="#dce0e8">4 入场费 / 实盘本金 / 发起人信用</text>
+<text x="64" y="770" font-size="40" fill="#dce0e8">5 奖金线在哪？榜单藏了什么？</text>
+<text x="64" y="880" font-size="40" fill="#dce0e8">6 税后净现金期望 ÷ 工时划算吗？</text>
+<text x="64" y="1060" font-size="44" font-weight="bold" fill="#ffb400">任何一项不过，就别开工。</text>
+<text x="64" y="1280" font-size="30" fill="#78808c">arena-playbook · SkillPay ¥9.9 · 购买指令见 README</text>
+</g></svg>
